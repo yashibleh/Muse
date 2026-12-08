@@ -1,0 +1,31 @@
+{
+  "provenance": {
+    "source": "DEAM (MediaEval Database for Emotional Analysis of Music)",
+    "source_version": "UNRESOLVED - record the release you downloaded",
+    "source_url": "UNRESOLVED - verify official distribution page (believed: https://cvml.unige.ch/databases/DEAM/)",
+    "publication": "Aljanaki, Yang, Soleymani (2017), 'Developing a benchmark for emotional analysis of music', PLOS ONE",
+    "annotation_type": "dynamic (time-varying) arousal & valence; also song-level",
+    "targets": [
+      "arousal",
+      "valence"
+    ],
+    "license": "UNRESOLVED - read the license on the download page before use/redistribution"
+  },
+  "alignment": {
+    "n_arousal": 129999,
+    "n_valence": 129998,
+    "n_aligned": 129995,
+    "n_dropped_missing_partner": 7,
+    "n_nan_dropped": 4149497,
+    "n_songs": 1802,
+    "scale_arousal": "[-1,1] (unchanged)",
+    "scale_valence": "[-1,1] (unchanged)"
+  },
+  "skipped_song_ids": [],
+  "feature_version": "fv0.1",
+  "sample_rate": 22050,
+  "step_s": 0.5,
+  "context_s": 5.0,
+  "n_rows": 129995,
+  "n_songs": 1802
+}

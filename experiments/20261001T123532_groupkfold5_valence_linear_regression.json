@@ -1,0 +1,41 @@
+{
+  "name": "groupkfold5_valence",
+  "model": "linear_regression",
+  "parameters": {
+    "n_splits": 5
+  },
+  "dataset": "DEAM",
+  "feature_version": "fv0.1",
+  "sample_rate": 22050,
+  "step_s": 0.5,
+  "context_s": 5.0,
+  "sequence_length": 20,
+  "split": {
+    "method": "GroupKFold(groups=song_id)",
+    "n_splits": 5
+  },
+  "seed": 42,
+  "metrics": {
+    "mae": 0.1693420781861546,
+    "rmse": 0.21726284765495577,
+    "r2": 0.24887549766487876,
+    "mae_mean": 0.1693420781861546,
+    "mae_std": 0.008241900865264403,
+    "rmse_mean": 0.21726284765495577,
+    "rmse_std": 0.0117744080082964,
+    "r2_mean": 0.24887549766487876,
+    "r2_std": 0.04841996886991833
+  },
+  "timestamp": "2026-10-01T12:35:32+00:00",
+  "notes": "",
+  "environment": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "librosa": "0.11.0",
+    "soundfile": "0.14.0"
+  }
+}
