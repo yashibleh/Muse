@@ -1,6 +1,5 @@
-"""Shared training utilities: group-aware splitting, metrics, table loading."""
-from __future__ import annotations
 
+from __future__ import annotations
 import numpy as np
 import pandas as pd
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
@@ -9,7 +8,6 @@ from sklearn.model_selection import GroupKFold, GroupShuffleSplit
 from app.config import Settings
 from app.features.extractor import base_columns
 from app.utils import json_safe
-
 
 def load_table(cfg: Settings) -> pd.DataFrame:
     path = cfg.processed_dir / "deam_features.csv"
@@ -39,7 +37,6 @@ def group_split(df: pd.DataFrame, seed: int, test_size: float) -> tuple[np.ndarr
     tr, te = next(gss.split(df, groups=df["song_id"]))
     assert_disjoint(df, tr, te)
     return tr, te
-
 
 def assert_disjoint(df: pd.DataFrame, tr: np.ndarray, te: np.ndarray) -> None:
     overlap = set(df["song_id"].iloc[tr]) & set(df["song_id"].iloc[te])
